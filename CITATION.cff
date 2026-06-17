@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Assessing the 15-Minute City Readiness of Large Housing Estates"
+message: "If you use this repository, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Mazumder"
+    given-names: "Srijan"
+year: 2026
+repository-code: "https://github.com/mazumdersrijan101-collab/assessing-15-minute-city-readiness-large-housing-estates"
+keywords:
+  - 15-minute city
+  - accessibility analysis
+  - large housing estates
+  - GOAT
+  - H3
+  - GIS
+  - urban planning
+

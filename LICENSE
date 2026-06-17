@@ -1,0 +1,8 @@
+This repository contains academic research code and modified components derived from GOAT (Geo Open Accessibility Tool).
+
+GOAT is distributed under the GNU General Public License v3.0 (GPL-3.0). Modified GOAT-derived code in this repository should therefore be treated under GPL-3.0-compatible terms.
+
+Original research scripts, documentation, and figures are provided for academic transparency and reproducibility. If you intend to reuse, redistribute, or integrate this code elsewhere, verify the license obligations of the upstream GOAT project and cite the author of this repository.
+
+Author: Srijan Mazumder
+
